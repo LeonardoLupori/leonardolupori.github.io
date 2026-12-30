@@ -171,6 +171,27 @@ nav a,
   padding: 8px 0;
 }
 
+/* Quieter links that lead to more detail: no line until you point at them */
+.deeper {
+  font-size: 16px;
+}
+
+.deeper a {
+  color: var(--soft-text);
+  text-decoration-color: transparent;
+}
+
+.deeper a::after {
+  content: "\00a0→" / "";
+  color: var(--pink);
+}
+
+.deeper a:hover,
+.deeper a:focus-visible {
+  color: var(--pink);
+  text-decoration-color: var(--pink);
+}
+
 /* Layout */
 
 section {

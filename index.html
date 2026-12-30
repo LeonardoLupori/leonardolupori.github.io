@@ -9,7 +9,7 @@ layout: default
     <p class="handwritten greeting">{{ home.intro.greeting }}</p>
     <h1>{{ home.intro.first_name }}<br>{{ home.intro.last_name }}</h1>
     <p class="lead">{{ home.intro.lead }}</p>
-    <p class="soft">{{ home.intro.bio }}</p>
+    <div class="soft">{{ home.intro.bio | markdownify }}</div>
   </div>
 </div>
 
@@ -20,6 +20,7 @@ layout: default
     <div>
       <h3>{{ theme.title }}</h3>
       <p class="soft">{{ theme.text }}</p>
+      {% if theme.link %}<div class="links deeper">{% include link.html name=theme.link.name url=theme.link.url %}</div>{% endif %}
     </div>
     {% endfor %}
   </div>
@@ -39,7 +40,7 @@ layout: default
       {% if project.handwritten_note %}<p class="handwritten">{{ project.handwritten_note }}</p>{% endif %}
     </div>
     {% endfor %}
-    <div class="links">{% include link.html name=home.more_projects.name url=home.more_projects.url %}</div>
+    <div class="links deeper">{% include link.html name=home.more_projects.name url=home.more_projects.url %}</div>
   </div>
 </section>
 
@@ -52,7 +53,7 @@ layout: default
       <div class="details">{{ paper.details }}</div>
     </li>
     {% endfor %}
-    <li class="links">{% include link.html name=home.more_papers.name url=home.more_papers.url %}</li>
+    <li class="links deeper">{% include link.html name=home.more_papers.name url=home.more_papers.url %}</li>
   </ul>
 </section>
 

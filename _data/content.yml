@@ -1,32 +1,60 @@
 # All the texts of the home page are in this file.
 # Texts in [square brackets] are placeholders.
 # A link with an empty url is shown as plain grey text until you add the address.
+# In the bio you can write a link inside the text like this: [words to click](https://address)
 
 intro:
   greeting: Hello, I’m
   first_name: Leonardo
   last_name: Lupori
   lead: >-
-    I am a neuroscientist. I study how psychiatric treatments act on the brain,
-    by looking at what they change in the activity of neurons.
+    I am a neuroscientist. I study neuroplasticity, the brain’s ability to change,
+    and how treatments for psychiatric disorders make use of it.
   bio: >-
-    [Two or three sentences about you: where you work now, where you trained,
-    and what made you curious about this question.]
+    I am a postdoc in [Georg Keller’s lab](https://www.fmi.ch/keller.g)
+    at the Friedrich Miescher Institute (FMI) in Basel.
+    I did my PhD in Pisa, at the Scuola Normale Superiore, with [Tommaso Pizzorusso](https://www.sns.it/en/persona/tommaso-pizzorusso).
 
 research:
-  - title: "[Research theme one]"
-    text: "[Two sentences on the question and why it matters, written for a reader outside your field.]"
-  - title: "[Research theme two]"
-    text: "[Two sentences on the approach: what you record, and what it can tell us about a treatment.]"
+  - title: Antipsychotic drugs
+    text: >-
+      Antipsychotics are usually taken every day, but their benefits take days to weeks to develop.
+      I study the slow changes they leave in the brain. In mice, a single dose of clozapine
+      alters the activity of the cortex for days after the drug is gone.
+    link:
+      name: What a single dose can do
+      url: https://doi.org/10.64898/2026.03.27.714783
+  - title: Electroconvulsive therapy
+    text: >-
+      ECT is one of the most effective treatments for severe depression, and we still do not know why it works.
+      In mice, Hugo Ladret, I and colleagues found that it can set off a slow wave of activity
+      across the cortex, and that this wave, more than the seizure, switches on a gene linked to plasticity.
+    link:
+      name: What ECT sets in motion
+      url: https://doi.org/10.7554/eLife.111896
+  - title: Perineuronal nets
+    text: >-
+      These nets surround some neurons and limit how much the adult brain can change.
+      They are also altered in schizophrenia. I map where they are
+      and study how they regulate plasticity.
+    link:
+      name: Where the nets are
+      url: https://doi.org/10.1016/j.celrep.2023.112788
+  - title: Brain anatomy, tools and software
+    text: >-
+      Many of these questions start with where things are in the brain.
+      I develop methods and software to find and count cells in brain sections
+      and assign them to the right region.
 
 built:
   - title: Verso
-    text: "[One sentence on what Verso does and who it is for.]"
+    text: >-
+      A desktop app that aligns images of brain sections to a 3D reference atlas,
+      for anyone who needs to know which brain region they are looking at.
+      It is still in early development.
     links:
       - name: See the code
         url: https://github.com/LeonardoLupori/verso
-      - name: Read the tutorials
-        url: ""
   - title: PNN Atlas
     text: >-
       A map of perineuronal nets, the mesh that surrounds some neurons,
