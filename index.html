@@ -26,7 +26,7 @@ layout: default
 </section>
 
 <section id="built">
-  <h2>Things I built</h2>
+  <h2>Things I work on</h2>
   <div class="columns">
     {% for project in home.built %}
     <div>
@@ -39,6 +39,7 @@ layout: default
       {% if project.handwritten_note %}<p class="handwritten">{{ project.handwritten_note }}</p>{% endif %}
     </div>
     {% endfor %}
+    <div class="links">{% include link.html name=home.more_projects.name url=home.more_projects.url %}</div>
   </div>
 </section>
 
@@ -51,13 +52,16 @@ layout: default
       <div class="details">{{ paper.details }}</div>
     </li>
     {% endfor %}
+    <li class="links">{% include link.html name=home.more_papers.name url=home.more_papers.url %}</li>
   </ul>
 </section>
 
 <section id="contact">
   <h2>Get in touch</h2>
+  {% comment %} The email is written in HTML codes, so that simple spam robots do not recognise it {% endcomment %}
+  {% assign email = home.contact.email | replace: "@", "&#64;" | replace: ".", "&#46;" %}
   <div>
-    <p>{{ home.contact.text }} {% if home.contact.email != "" %}<a href="mailto:{{ home.contact.email }}">{{ home.contact.email }}</a>{% else %}<span class="no-link">[your email]</span>{% endif %}.</p>
+    <p>{{ home.contact.text }} {% if home.contact.email != "" %}<a href="mailto:{{ email }}">{{ email }}</a>{% else %}<span class="no-link">[your email]</span>{% endif %}.</p>
     <div class="links">
       {% for link in home.contact.links %}{% include link.html name=link.name url=link.url %}
       {% endfor %}

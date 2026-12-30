@@ -36,31 +36,36 @@ built:
         url: https://pnnatlas.sns.it
       - name: Read the paper
         url: https://doi.org/10.1016/j.celrep.2023.112788
-    handwritten_note: made with many colleagues
+
+more_projects:
+  name: More on my GitHub
+  url: https://github.com/LeonardoLupori
 
 papers:
-  - title: "[Title of a selected paper, usually long enough to run over one line]"
-    details: "[Authors], [Journal], [Year]"
-    url: ""
-  - title: "[Title of a second selected paper]"
-    details: "[Authors], [Journal], [Year]"
-    url: ""
-  - title: "[Title of a third selected paper, or a preprint]"
-    details: "[Authors], [Journal], [Year]"
-    url: ""
+  - title: A single dose of the antipsychotic drug clozapine has long-term behavioral and functional effects in mice
+    details: Lupori et al., bioRxiv (preprint), 2026
+    url: https://doi.org/10.64898/2026.03.27.714783
+  - title: A comprehensive atlas of perineuronal net distribution and colocalization with parvalbumin in the adult mouse brain
+    details: Lupori et al., Cell Reports, 2023
+    url: https://doi.org/10.1016/j.celrep.2023.112788
+  - title: The gut microbiota of environmentally enriched mice regulates visual cortical plasticity
+    details: Lupori et al., Cell Reports, 2022
+    url: https://doi.org/10.1016/j.celrep.2021.110212
+
+more_papers:
+  name: All my papers on Google Scholar
+  url: https://scholar.google.com/citations?user=6or3xDkAAAAJ
 
 contact:
   text: >-
     I am always happy to hear from people who work on similar questions.
     Write to me at
-  email: ""
+  email: leonardo.lupori@fmi.ch
   signature: Leonardo
   links:
     - name: Google Scholar
-      url: ""
+      url: https://scholar.google.com/citations?user=6or3xDkAAAAJ
     - name: ORCID
-      url: ""
+      url: https://orcid.org/0000-0003-0458-5635
     - name: GitHub
       url: https://github.com/LeonardoLupori
-    - name: Download CV
-      url: ""

@@ -213,11 +213,8 @@ section {
   height: auto;
 }
 
-.cells text {
-  font: 34px "Reenie Beanie", cursive;
-}
-
-/* Some cells light up quickly and fade slowly. Others stay pink and only change a little. */
+/* Some cells light up quickly and fade slowly. Others stay pink and only change a little.
+   The cells only fade and never move, so this also runs when a device asks for less motion. */
 .fire {
   opacity: 0;
   animation: fire 10s linear infinite;
@@ -239,14 +236,6 @@ section {
   50% { opacity: 0.78; }
 }
 
-/* No movement for visitors who turned animations off on their device */
-@media (prefers-reduced-motion: reduce) {
-  .fire,
-  .rest {
-    animation: none;
-  }
-}
-
 /* Phones and small windows */
 @media (max-width: 860px) {
   .hero {
@@ -265,11 +254,15 @@ section {
     margin: 0 -24px 32px;
   }
 
-  .cells .note {
-    display: none;
-  }
-
   section {
     grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Narrow phones: keep the menu on one line */
+@media (max-width: 420px) {
+  nav {
+    column-gap: 12px;
+    font-size: 15px;
   }
 }
