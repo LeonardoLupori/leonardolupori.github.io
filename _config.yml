@@ -1,11 +1,10 @@
 title: Leonardo Lupori
 description: Neuroscientist. I study how psychiatric treatments act on the brain.
-url: https://leonardolupori.github.io
+url: https://www.luporileonardo.com
 lang: en
 
-# While this is false, search engines are asked not to list the site.
-# Change it to true when the real texts are in place.
-public: false
+# Search engines may list the site. Change this to false to ask them not to.
+public: true
 
 exclude:
   - README.md
