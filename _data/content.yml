@@ -61,7 +61,7 @@ built:
       across more than 600 regions of the adult mouse brain.
     links:
       - name: Open the atlas
-        url: https://pnnatlas.sns.it
+        url: https://www.pnnatlas.sns.it
       - name: Read the paper
         url: https://doi.org/10.1016/j.celrep.2023.112788
 
