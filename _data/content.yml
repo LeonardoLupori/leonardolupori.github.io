@@ -1,0 +1,66 @@
+# All the texts of the home page are in this file.
+# Texts in [square brackets] are placeholders.
+# A link with an empty url is shown as plain grey text until you add the address.
+
+intro:
+  greeting: Hello, I’m
+  first_name: Leonardo
+  last_name: Lupori
+  lead: >-
+    I am a neuroscientist. I study how psychiatric treatments act on the brain,
+    by looking at what they change in the activity of neurons.
+  bio: >-
+    [Two or three sentences about you: where you work now, where you trained,
+    and what made you curious about this question.]
+
+research:
+  - title: "[Research theme one]"
+    text: "[Two sentences on the question and why it matters, written for a reader outside your field.]"
+  - title: "[Research theme two]"
+    text: "[Two sentences on the approach: what you record, and what it can tell us about a treatment.]"
+
+built:
+  - title: Verso
+    text: "[One sentence on what Verso does and who it is for.]"
+    links:
+      - name: See the code
+        url: https://github.com/LeonardoLupori/verso
+      - name: Read the tutorials
+        url: ""
+  - title: PNN Atlas
+    text: >-
+      A map of perineuronal nets, the mesh that surrounds some neurons,
+      across more than 600 regions of the adult mouse brain.
+    links:
+      - name: Open the atlas
+        url: https://pnnatlas.sns.it
+      - name: Read the paper
+        url: https://doi.org/10.1016/j.celrep.2023.112788
+    handwritten_note: made with many colleagues
+
+papers:
+  - title: "[Title of a selected paper, usually long enough to run over one line]"
+    details: "[Authors], [Journal], [Year]"
+    url: ""
+  - title: "[Title of a second selected paper]"
+    details: "[Authors], [Journal], [Year]"
+    url: ""
+  - title: "[Title of a third selected paper, or a preprint]"
+    details: "[Authors], [Journal], [Year]"
+    url: ""
+
+contact:
+  text: >-
+    I am always happy to hear from people who work on similar questions.
+    Write to me at
+  email: ""
+  signature: Leonardo
+  links:
+    - name: Google Scholar
+      url: ""
+    - name: ORCID
+      url: ""
+    - name: GitHub
+      url: https://github.com/LeonardoLupori
+    - name: Download CV
+      url: ""

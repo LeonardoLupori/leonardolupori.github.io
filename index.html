@@ -1,0 +1,67 @@
+---
+layout: default
+---
+{% assign home = site.data.content %}
+
+<div class="hero">
+  {% include cells.svg %}
+  <div class="intro">
+    <p class="handwritten greeting">{{ home.intro.greeting }}</p>
+    <h1>{{ home.intro.first_name }}<br>{{ home.intro.last_name }}</h1>
+    <p class="lead">{{ home.intro.lead }}</p>
+    <p class="soft">{{ home.intro.bio }}</p>
+  </div>
+</div>
+
+<section id="research">
+  <h2>Research</h2>
+  <div class="columns">
+    {% for theme in home.research %}
+    <div>
+      <h3>{{ theme.title }}</h3>
+      <p class="soft">{{ theme.text }}</p>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+<section id="built">
+  <h2>Things I built</h2>
+  <div class="columns">
+    {% for project in home.built %}
+    <div>
+      <h3>{{ project.title }}</h3>
+      <p class="soft">{{ project.text }}</p>
+      <div class="links">
+        {% for link in project.links %}{% include link.html name=link.name url=link.url %}
+        {% endfor %}
+      </div>
+      {% if project.handwritten_note %}<p class="handwritten">{{ project.handwritten_note }}</p>{% endif %}
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+<section id="papers">
+  <h2>Selected papers</h2>
+  <ul class="papers">
+    {% for paper in home.papers %}
+    <li>
+      {% include link.html name=paper.title url=paper.url %}
+      <div class="details">{{ paper.details }}</div>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section id="contact">
+  <h2>Get in touch</h2>
+  <div>
+    <p>{{ home.contact.text }} {% if home.contact.email != "" %}<a href="mailto:{{ home.contact.email }}">{{ home.contact.email }}</a>{% else %}<span class="no-link">[your email]</span>{% endif %}.</p>
+    <div class="links">
+      {% for link in home.contact.links %}{% include link.html name=link.name url=link.url %}
+      {% endfor %}
+    </div>
+    <p class="handwritten signature">{{ home.contact.signature }}</p>
+  </div>
+</section>
